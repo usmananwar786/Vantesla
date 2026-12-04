@@ -11,3 +11,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     </BrowserRouter>
   </React.StrictMode>
 );
+
+import "./motion-design.css";
+
+import "./enhanced.css";
